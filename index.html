@@ -55,3 +55,10 @@
   <ol class="steps" id="steps" aria-label="Progress"><li>Your details</li><li>Your booking</li><li>Confirm</li></ol>
   <form id="bookForm" novalidate>
     <div class="step" data-step="0">
+         <label for="bn">Full name</label><input id="bn" autocomplete="name" required>
+      <label for="bc">Email or phone</label><input id="bc" autocomplete="email" required>
+      <p class="hint">We only use this to confirm your place.</p>
+    </div>
+    <div class="step" data-step="1" hidden>
+      <label for="be">Which event?</label><select id="be" required></select>
+      <label for="bs">Support needs (optional)</label><input id="bs" placeholder="e.g. step-free access, interpreter">
