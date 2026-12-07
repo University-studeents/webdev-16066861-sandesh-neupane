@@ -17,3 +17,11 @@ nav a[aria-current=page]{background:var(--ink);color:#fff}
 .btn-alt{background:var(--ink);border-color:var(--ink)}
 .btn-ghost{background:transparent;color:var(--teal)}
 .btn:hover{filter:brightness(1.15)}
+.cards{display:grid;gap:1rem;margin:1.25rem 0}main{max-width:64rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+main:focus,h1:focus{outline:none}
+h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;margin:.5rem 0 1rem}
+h2{font-size:1.3rem;margin:0 0 .5rem}
+.lead{max-width:36rem}
+.card{overflow:hidden;padding:1.25rem;border-radius:12px;border:2px solid var(--line);color:var(--ink);text-decoration:none;background:#fff}
+a.card:hover{transform:translateY(-2px)}
+.c-yellow{background:var(--yellow)}.c-pink{background:var(--pink)}.c-dark{background:var(--teal);color:#fff;border-color:var(--teal)}
