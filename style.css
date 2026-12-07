@@ -6,3 +6,9 @@ body{margin:0;font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;ba
 .skip{position:absolute;left:-9999px;background:#fff;padding:.75rem}
 .skip:focus{left:.5rem;top:.5rem;z-index:9}
 :focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;padding:.75rem 1rem;background:var(--sage);position:sticky;top:0;z-index:5}
+.logo{font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:none;width:100%;flex-direction:column;gap:.5rem}
+nav.open{display:flex}
+nav a{padding:.75rem 1rem;border:2px solid var(--ink);border-radius:999px;text-decoration:none;color:var(--ink);text-align:center;min-height:48px}
+nav a[aria-current=page]{background:var(--ink);color:#fff}
