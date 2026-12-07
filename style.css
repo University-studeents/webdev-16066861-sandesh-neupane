@@ -2,3 +2,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink)}
+.sr{position:absolute;left:-9999px}
+.skip{position:absolute;left:-9999px;background:#fff;padding:.75rem}
+.skip:focus{left:.5rem;top:.5rem;z-index:9}
+:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
