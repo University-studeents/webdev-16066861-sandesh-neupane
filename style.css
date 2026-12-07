@@ -1,0 +1,4 @@
+:root{--teal:#1f5c52;--sage:#a9c1b5;--cream:#f6f7ee;--pink:#fde0dc;--yellow:#fff1c9;--ink:#1d2a27;--line:#3d5a52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:1.125rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink)}
