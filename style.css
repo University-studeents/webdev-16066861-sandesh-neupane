@@ -25,3 +25,10 @@ h2{font-size:1.3rem;margin:0 0 .5rem}
 .card{overflow:hidden;padding:1.25rem;border-radius:12px;border:2px solid var(--line);color:var(--ink);text-decoration:none;background:#fff}
 a.card:hover{transform:translateY(-2px)}
 .c-yellow{background:var(--yellow)}.c-pink{background:var(--pink)}.c-dark{background:var(--teal);color:#fff;border-color:var(--teal)}
+.big{font-size:1.6rem;font-weight:700;color:var(--ink)}
+input,select,textarea{width:100%;min-height:48px;padding:.6rem .75rem;border:2px solid var(--line);border-radius:8px;font:inherit;background:#fff;margin:.25rem 0 1rem}
+label{font-weight:600;display:block}
+.row{display:flex;gap:.5rem;align-items:flex-end}.row input{margin:0}.row.wrap{flex-direction:column;align-items:stretch}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+.chips button{min-height:44px;padding:.4rem 1rem;border:2px solid var(--line);border-radius:999px;background:#fff;font:inherit;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
