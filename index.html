@@ -87,3 +87,10 @@
     <div class="card c-pink"><h2>Visit us</h2><p>Hub Centre, High Street. Drop in, no booking needed.</p></div>
     <div class="card c-dark"><h2>In an emergency</h2><p>Call 999. For urgent mental health help call NHS 111.</p></div>
   </div>
+  <h2>Send a message</h2><p class="note">Demonstration only. Please do not enter real personal information.</p>
+  <form id="cForm" novalidate>
+    <label for="cn">Your name</label><input id="cn" autocomplete="name" required>
+    <label for="cm">How can we help?</label><textarea id="cm" rows="4" required></textarea>
+    <p id="cErr" class="err" role="alert"></p>
+    <button class="btn">Send message</button>
+  </form>
