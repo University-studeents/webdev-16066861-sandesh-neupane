@@ -48,3 +48,9 @@ form{max-width:36rem}
 dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem}dt{font-weight:600}dd{margin:0}
 .err{color:#9b1c1c;font-weight:600;min-height:1.5em}.ok{background:var(--yellow);padding:1rem;border-radius:8px;max-width:36rem}
 .note,.hint{font-size:.95rem}.note{background:var(--yellow);padding:.5rem .75rem;border-radius:8px;display:inline-block}
+footer{padding:1.5rem 1rem;background:var(--ink);color:#fff;text-align:center;font-size:.95rem}
+[hidden]{display:none!important}
+@media(min-width:48rem){
+  .menu-btn{display:none}
+  nav{display:flex;flex-direction:row;width:auto}
+  .logo{margin-right:1rem}
