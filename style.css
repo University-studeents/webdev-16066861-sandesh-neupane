@@ -38,3 +38,7 @@ details{margin:.5rem 0}summary{cursor:pointer;min-height:44px;padding:.5rem 0;fo
 .acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
 .list{list-style:none;padding:0;display:grid;gap:1rem}
 .list li{display:grid;gap:.5rem;padding:1rem;background:#fff;border:2px solid var(--line);border-radius:12px}
+.date{font-weight:700;color:var(--teal)}
+.steps{display:flex;gap:.5rem;list-style:none;padding:0;counter-reset:s}
+.steps li{flex:1;padding:.5rem;border-bottom:4px solid var(--sage);counter-increment:s;font-size:.95rem}
+.steps li::before{content:counter(s) ". "}
