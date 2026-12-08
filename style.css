@@ -54,3 +54,9 @@ footer{padding:1.5rem 1rem;background:var(--ink);color:#fff;text-align:center;fo
   .menu-btn{display:none}
   nav{display:flex;flex-direction:row;width:auto}
   .logo{margin-right:1rem}
+   .top{flex-wrap:nowrap}.top nav{margin-right:auto}
+  .cards{grid-template-columns:repeat(2,1fr)}.cards.three{grid-template-columns:repeat(3,1fr)}
+  .row.wrap{flex-direction:row;align-items:center}
+  .list li{grid-template-columns:8rem 1fr auto;align-items:center}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
