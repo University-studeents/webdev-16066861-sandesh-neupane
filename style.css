@@ -86,3 +86,8 @@ h1{letter-spacing:-.035em;font-size:clamp(2rem,4vw,3.2rem)}
 .search .row{max-width:45rem}
 .list li{border:1px solid #234b3520;border-radius:14px;padding:1.25rem}
 .btn{border-radius:999px;font-size:.95rem}
+[data-view=book] form,[data-view=contact] form{background:white;padding:1.5rem;border-radius:16px}
+footer{margin-top:auto}
+@media(min-width:60rem){.hero{padding:2rem;grid-template-columns:1fr 1.15fr}.hero img{height:340px}.cards.three{gap:1.25rem}.list li{grid-template-columns:8rem 8rem 1fr auto}.list li .thumb{height:90px}}
+@media(min-width:48rem) and (max-width:65rem){.top{flex-wrap:wrap}.top nav{order:3;width:100%;justify-content:center}}
+@media(max-width:35rem){main{padding:1.25rem 1rem 2rem}.hero{padding:1rem}.hero img{height:210px}.top{gap:.5rem}.logo{font-size:1.05rem}.top>.btn{font-size:.8rem;padding:.6rem}.search .row{align-items:stretch;flex-direction:column}}
