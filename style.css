@@ -32,3 +32,9 @@ label{font-weight:600;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
 .chips button{min-height:44px;padding:.4rem 1rem;border:2px solid var(--line);border-radius:999px;background:#fff;font:inherit;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chips button[aria-pressed=true]::before{content:"✓ "}
+.tag{display:inline-block;padding:.1rem .6rem;border-radius:6px;background:var(--sage);font-size:.9rem;margin-right:.4rem}
+details{margin:.5rem 0}summary{cursor:pointer;min-height:44px;padding:.5rem 0;font-weight:600}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+.list{list-style:none;padding:0;display:grid;gap:1rem}
+.list li{display:grid;gap:.5rem;padding:1rem;background:#fff;border:2px solid var(--line);border-radius:12px}
