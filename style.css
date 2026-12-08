@@ -77,3 +77,8 @@ h1{letter-spacing:-.035em;font-size:clamp(2rem,4vw,3.2rem)}
 .hero{background:#e2ebdc;border-radius:24px;overflow:hidden;padding:1.5rem;gap:2rem}
 .hero img{border:0;height:280px;border-radius:16px}
 .hero .lead{font-size:1.15rem}
+.card{border:1px solid #234b3520;border-radius:16px;box-shadow:0 5px 18px #193b2510;transition:transform .2s,box-shadow .2s}
+.card:hover{box-shadow:0 8px 24px #193b2520}
+.card .pic{height:175px}
+.card p{margin:.5rem 0 1rem}
+.c-dark{background:#165b52}
