@@ -9,3 +9,8 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const services = [
   {id:1, name:'Talk It Through Counselling', cat:'Mental health', sum:'Free one-to-one counselling for anxiety and low mood.', how:'Phone or walk-in', lang:'Arabic, Polish, English', cost:'Free', detail:'Open to adults 18+. Self-referral. Your details stay confidential.'},
   {id:2, name:'Steady Steps Walking Group', cat:'Physical activity', sum:'Gentle weekly walks for all fitness levels.', how:'Just turn up', lang:'English', cost:'Free', detail:'Meet at the Hub Centre. Benches and rest stops on the route.'},
+  {id:3, name:'Family Matters Drop-in', cat:'Family support', sum:'Advice on parenting, school worries and carer support.', how:'Walk-in or phone', lang:'English, Urdu', cost:'Free', detail:'Children welcome. Play area available.'},
+  {id:4, name:'Mindful Mornings', cat:'Mental health', sum:'Short guided sessions to manage stress.', how:'Book online', lang:'English', cost:'Free', detail:'Online and in person. No experience needed.'},
+  {id:5, name:'Chair Yoga', cat:'Physical activity', sum:'Seated stretching for strength and balance.', how:'Book online', lang:'English', cost:'£3 or free if on benefits', detail:'Suitable for older adults and limited mobility.'},
+  {id:6, name:'Young Carers Club', cat:'Family support', sum:'A relaxed space for young carers aged 8–16.', how:'Phone', lang:'English', cost:'Free', detail:'Parent or guardian should call first.'}
+];
