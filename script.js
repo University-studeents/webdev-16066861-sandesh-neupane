@@ -22,3 +22,11 @@ const events = [
   {id:4, title:'Family Fun Afternoon', off:12, time:'2:00pm', place:'Hub Centre', online:false, drop:false},
   {id:5, title:'Chair Yoga Taster', off:15, time:'11:00am', place:'Library Hall', online:false, drop:false}
 ];
+const stories = [
+  ['Walking back to life','Stories','A fictional group of neighbours found friendship on Thursday walks.'],
+  ['Hub opens its doors','News','The new Wellbeing Hub opens with free drop-in sessions.'],
+  ['A parent finds support','Stories','One parent explains how the Family Matters drop-in helped.'],
+  ['New online sessions','News','Mindful Mornings now runs online for people who cannot travel.'],
+  ['Young carers have their say','Stories','Young carers shape the activities at their new club.'],
+  ['Winter wellbeing tips','News','Simple ways to look after yourself when the days get shorter.']
+];
