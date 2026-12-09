@@ -30,3 +30,10 @@ const stories = [
   ['Young carers have their say','Stories','Young carers shape the activities at their new club.'],
   ['Winter wellbeing tips','News','Simple ways to look after yourself when the days get shorter.']
 ];
+const catImg = {'Mental health':'mental','Physical activity':'activity','Family support':'family'};
+const fmt = d => d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
+
+/* ---------- Navigation (hash routing) ---------- */
+const views = $$('[data-view]');
+function show() {
+  let v = location.hash.slice(1) || 'home';
