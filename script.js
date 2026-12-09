@@ -14,3 +14,11 @@ const services = [
   {id:5, name:'Chair Yoga', cat:'Physical activity', sum:'Seated stretching for strength and balance.', how:'Book online', lang:'English', cost:'£3 or free if on benefits', detail:'Suitable for older adults and limited mobility.'},
   {id:6, name:'Young Carers Club', cat:'Family support', sum:'A relaxed space for young carers aged 8–16.', how:'Phone', lang:'English', cost:'Free', detail:'Parent or guardian should call first.'}
 ];
+const day = n => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate() + n); return d; };
+const events = [
+  {id:1, title:'Stress Less Workshop', off:2, time:'6:00pm', place:'Hub Centre', online:false, drop:false},
+  {id:2, title:'Community Walk', off:4, time:'10:00am', place:'Riverside Park', online:false, drop:true},
+  {id:3, title:'Mindful Mornings (online)', off:5, time:'9:30am', place:'Online', online:true, drop:false},
+  {id:4, title:'Family Fun Afternoon', off:12, time:'2:00pm', place:'Hub Centre', online:false, drop:false},
+  {id:5, title:'Chair Yoga Taster', off:15, time:'11:00am', place:'Library Hall', online:false, drop:false}
+];
