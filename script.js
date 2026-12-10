@@ -37,3 +37,8 @@ const fmt = d => d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', 
 const views = $$('[data-view]');
 function show() {
   let v = location.hash.slice(1) || 'home';
+   if (!views.some(s => s.dataset.view === v)) v = 'home';
+  views.forEach(s => s.hidden = s.dataset.view !== v);
+  $$('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  $('nav').classList.remove('open'); $('.menu-btn').setAttribute('aria-expanded','false');
+  document.title = v[0].toUpperCase() + v.slice(1) + ' | Community Wellbeing Hub';
